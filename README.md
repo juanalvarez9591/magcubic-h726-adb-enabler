@@ -1,6 +1,6 @@
 # Magcubic / Hotack H726 (ADT-3) — deterministic ADB enabler
 
-![Proyector Mini UltraHD HY-300](assets/hy-300-mercado-libre.jpg)
+<img src="assets/hy-300-mercado-libre.jpg" alt="Proyector Mini UltraHD HY-300" width="320">
 
 > **También conocido como los proyectores chinardos que se compran en Mercado Libre.**
 
